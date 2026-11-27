@@ -1,0 +1,11 @@
+{
+  "name": "ai-film-studio-level2",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node --check app.js"
+  },
+  "description": "Offline-capable production asset builder for the complete AI Film Studio Level 2 frontend"
+}

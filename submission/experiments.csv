@@ -1,0 +1,11 @@
+experiment_id,date,objective,stage,provider,model_version,prompt_version,parameters,seed,input_asset,output_asset,latency_seconds,gpu_minutes,cost_usd,quality_score,reviewer,observation,decision,next_change,evidence_link
+E01,,,,,,,,,,,,,,,,,,,
+E02,,,,,,,,,,,,,,,,,,,
+E03,,,,,,,,,,,,,,,,,,,
+E04,,,,,,,,,,,,,,,,,,,
+E05,,,,,,,,,,,,,,,,,,,
+E06,,,,,,,,,,,,,,,,,,,
+E07,,,,,,,,,,,,,,,,,,,
+E08,,,,,,,,,,,,,,,,,,,
+E09,,,,,,,,,,,,,,,,,,,
+E10,,,,,,,,,,,,,,,,,,,

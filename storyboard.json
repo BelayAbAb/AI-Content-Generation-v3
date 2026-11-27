@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "title": "Adwa: The Day the Empire Broke",
+    "logline": "On March 1, 1896, a united Ethiopian force under Emperor Menelik II and Empress Taytu shattered an invading Italian army, preserving the nation's sovereignty and sending shockwaves through the colonial world.",
+    "duration_seconds": 70,
+    "story_subject": "The Battle of Adwa (1896) — the decisive Ethiopian victory over Italy",
+    "story_source": "Historical accounts from Britannica, BBC Amharic, and ENA. PENDING review by historical consultant and native Amharic speaker."
+  },
+  "audience": {
+    "who": "Ethiopians and African diaspora, history enthusiasts, general audiences",
+    "where": "Mobile phones, streaming platforms, educational screenings",
+    "intended_feeling": "Pride, unity, reverence for sacrifice, inspiration"
+  },
+  "creative_direction": {
+    "theme": "United purpose can shatter an empire",
+    "style_block": "Cinematic Ethiopian highland atmosphere, dramatic natural light, earthy ochre and deep indigo palette, gentle film grain, epic yet respectful framing, realistic historical drama",
+    "tone": "Solemn, triumphant, reflective"
+  },
+  "languages": [
+    {
+      "code": "am-ET",
+      "name": "Amharic",
+      "subtitle_language": "English"
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "menelik",
+      "name": "Emperor Menelik II",
+      "description": "Dignified Ethiopian emperor, mid-50s, commanding presence, wearing traditional royal robes and crown, historically inspired appearance.",
+      "reference_image": "outputs/references/menelik_reference.png",
+      "consent_required": false,
+      "consent_record": "Historical figure depicted from archival descriptions; no living person's likeness used."
+    },
+    {
+      "character_id": "taytu",
+      "name": "Empress Taytu Betul",
+      "description": "Resolute Ethiopian empress, wearing royal garments, dignified and strategic, historically inspired appearance.",
+      "reference_image": "outputs/references/taytu_reference.png",
+      "consent_required": false,
+      "consent_record": "Historical figure depicted from archival descriptions; no living person's likeness used."
+    }
+  ],
+  "reference_sheet": {
+    "prompt": "Character and visual reference sheet for Emperor Menelik II and Empress Taytu Betul. Historical Ethiopian royal attire, consistent appearance, neutral background.",
+    "approved_image": "outputs/references/adwa_royal_reference.jpg"
+  },
+  "shots": [
+    {
+      "shot_id": "S01",
+      "scene_id": "prologue",
+      "duration_seconds": 8,
+      "purpose": "Establish the historical context and the threat.",
+      "shot_type": "extreme-wide",
+      "characters": [],
+      "visual_prompt": "A vast Ethiopian highland landscape at dawn, ancient mountains, mist rolling over valleys, a sense of timeless sovereignty. No people visible.",
+      "motion_prompt": "Very slow aerial drift forward over the highlands; mist moves gently.",
+      "negative_prompt": "text, watermark, modern structures, distorted landscape",
+      "narration": "በ፲፰፻፹፱ ዓ.ም ጣሊያን የውጫሌን ውል በማጣመም ኢትዮጵያን ቅኝ ግዛት ለማድረግ ተነሳች።",
+      "subtitle_en": "In 1889, Italy, through a mistranslated treaty, moved to claim Ethiopia as a colony.",
+      "music_cue": "Low, ominous sustained strings; distant wind.",
+      "seed": 2201,
+      "keyframe": "outputs/keyframes/ADWA_S01.ppm",
+      "video": "outputs/shots/ADWA_S01.fallback.json"
+    },
+    {
+      "shot_id": "S02",
+      "scene_id": "mobilization",
+      "duration_seconds": 8,
+      "purpose": "Show the unity of the Ethiopian people.",
+      "shot_type": "wide",
+      "characters": ["menelik"],
+      "visual_prompt": "Emperor Menelik II standing before a vast gathering of Ethiopian fighters from different regions, banners and spears raised, highland plateau setting, golden afternoon light.",
+      "motion_prompt": "Slow push-in toward the emperor; banners flutter gently in the wind.",
+      "negative_prompt": "text, watermark, modern weapons, distorted faces",
+      "narration": "አጼ ምኒልክ ከመላው አገሪቱ የተሰባሰበውን ሠራዊት መርተው ወደ ሰሜን አቀኑ።",
+      "subtitle_en": "Emperor Menelik led an army gathered from across the nation, marching north.",
+      "music_cue": "A steady, determined pulse begins; drums.",
+      "seed": 2202,
+      "keyframe": "outputs/keyframes/ADWA_S02.ppm",
+      "video": "outputs/shots/ADWA_S02.fallback.json"
+    },
+    {
+      "shot_id": "S03",
+      "scene_id": "night_march",
+      "duration_seconds": 8,
+      "purpose": "Depict the Italian advance and the intelligence advantage.",
+      "shot_type": "medium",
+      "characters": [],
+      "visual_prompt": "Italian soldiers in colonial uniforms marching in darkness over rocky mountain paths, disorganized columns, dim lantern light, tense atmosphere.",
+      "motion_prompt": "Low tracking shot alongside the marching column; shadows shift.",
+      "negative_prompt": "text, watermark, modern vehicles, clear faces",
+      "narration": "ጣሊያን ጦር በሌሊት ተንቀሳቀሰ። የኢትዮጵያ ስለላ ግን አስቀድሞ አውቆ ነበር።",
+      "subtitle_en": "The Italian army moved at night. Ethiopian intelligence knew in advance.",
+      "music_cue": "Tension builds; low percussion, dissonant strings.",
+      "seed": 2203,
+      "keyframe": "outputs/keyframes/ADWA_S03.ppm",
+      "video": "outputs/shots/ADWA_S03.fallback.json"
+    },
+    {
+      "shot_id": "S04",
+      "scene_id": "battle_dawn",
+      "duration_seconds": 8,
+      "purpose": "The decisive moment of battle.",
+      "shot_type": "extreme-wide",
+      "characters": [],
+      "visual_prompt": "Dawn breaking over the hills of Adwa, thousands of Ethiopian fighters charging down slopes, dust and banners rising, epic scale, dramatic golden light against dark sky.",
+      "motion_prompt": "Sweeping camera movement following the charge; dust billows.",
+      "negative_prompt": "text, watermark, gore, identifiable real faces",
+      "narration": "መጋቢት ፩ ቀን ፲፰፻፹፰ ዓ.ም. የኢትዮጵያ ሠራዊት በአድዋ ላይ ተከፈተ።",
+      "subtitle_en": "On March 1, 1896, the Ethiopian army engaged at Adwa.",
+      "music_cue": "Full orchestral swell; drums intensify.",
+      "seed": 2204,
+      "keyframe": "outputs/keyframes/ADWA_S04.ppm",
+      "video": "outputs/shots/ADWA_S04.fallback.json"
+    },
+    {
+      "shot_id": "S05",
+      "scene_id": "taytu",
+      "duration_seconds": 8,
+      "purpose": "Highlight Empress Taytu's role.",
+      "shot_type": "medium-close-up",
+      "characters": ["taytu"],
+      "visual_prompt": "Empress Taytu Betul among her troops, resolute expression, raising a spear or banner, surrounded by women and soldiers, smoke and dust in background.",
+      "motion_prompt": "Locked camera with slight handheld movement; smoke drifts.",
+      "negative_prompt": "text, watermark, distorted face",
+      "narration": "እቴጌ ጣይቱ ሠራዊቷን መርታ በጦርነቱ ተሳተፈች።",
+      "subtitle_en": "Empress Taytu led her own troops into the battle.",
+      "music_cue": "A brief, powerful motif; strings rising.",
+      "seed": 2205,
+      "keyframe": "outputs/keyframes/ADWA_S05.ppm",
+      "video": "outputs/shots/ADWA_S05.fallback.json"
+    },
+    {
+      "shot_id": "S06",
+      "scene_id": "aftermath",
+      "duration_seconds": 8,
+      "purpose": "Show the scale of victory without glorifying violence.",
+      "shot_type": "wide",
+      "characters": [],
+      "visual_prompt": "The battlefield at Adwa after the fighting, scattered equipment, distant figures, smoke rising, somber golden light, no visible casualties, respectful composition.",
+      "motion_prompt": "Slow, solemn pan across the field; smoke drifts.",
+      "negative_prompt": "text, watermark, gore, bodies, identifiable faces",
+      "narration": "የጣሊያን ጦር ተሸነፈ። ከስድስት ሺህ በላይ ወታደሮች ሞቱ፤ ሦስት ሺህ ወደ ላይ ተማረኩ።",
+      "subtitle_en": "The Italian army was routed. Over 6,000 were killed; some 3,000 captured.",
+      "music_cue": "Music softens; a somber, reflective phrase.",
+      "seed": 2206,
+      "keyframe": "outputs/keyframes/ADWA_S06.ppm",
+      "video": "outputs/shots/ADWA_S06.fallback.json"
+    },
+    {
+      "shot_id": "S07",
+      "scene_id": "legacy",
+      "duration_seconds": 8,
+      "purpose": "Connect Adwa to its global significance.",
+      "shot_type": "medium",
+      "characters": [],
+      "visual_prompt": "A vintage photograph or archival-style image of Ethiopian victory celebrations, or a symbolic image of a hand holding an old Ethiopian flag, warm sepia tones, dignified.",
+      "motion_prompt": "Very slow push-in; subtle light shift.",
+      "negative_prompt": "text, watermark, modern elements",
+      "narration": "የአድዋ ድል የጥቁር ሕዝቦች ነፃነት ተስፋ ሆነ።",
+      "subtitle_en": "Adwa became a beacon of hope for Black freedom worldwide.",
+      "music_cue": "Hopeful harmonic lift; strings open.",
+      "seed": 2207,
+      "keyframe": "outputs/keyframes/ADWA_S07.ppm",
+      "video": "outputs/shots/ADWA_S07.fallback.json"
+    },
+    {
+      "shot_id": "S08",
+      "scene_id": "closing",
+      "duration_seconds": 7,
+      "purpose": "Leave the audience with the meaning of Adwa.",
+      "shot_type": "close-up",
+      "characters": [],
+      "visual_prompt": "An empty battlefield at dusk, a single Ethiopian flag planted in the earth, gentle wind, fading golden light, poetic and contemplative.",
+      "motion_prompt": "Very slow push-in toward the flag; light fades almost imperceptibly.",
+      "negative_prompt": "text, watermark",
+      "narration": "አድዋ የኢትዮጵያ ብቻ አይደለችም፤ የአፍሪካም የመጀመሪያ ድል ናት።",
+      "subtitle_en": "Adwa was not Ethiopia's alone. It was Africa's first victory.",
+      "music_cue": "Resolve the motif; fade to silence.",
+      "seed": 2208,
+      "keyframe": "outputs/keyframes/ADWA_S08.ppm",
+      "video": "outputs/shots/ADWA_S08.fallback.json"
+    }
+  ],
+  "music": {
+    "prompt": "Original instrumental score, epic yet restrained Ethiopian-inspired orchestral colour, warm strings, soft krar-like timbre, gentle hand percussion, spacious sustained tones, solemn and ultimately hopeful, restrained under spoken narration, no vocals, clear emotional arc from tension to triumph to reflection, soft ending.",
+    "instrumental": true,
+    "duck_under_voice": true,
+    "cues": [
+      { "start_seconds": 0, "description": "ominous sustained opening" },
+      { "start_seconds": 16, "description": "determined pulse and drums" },
+      { "start_seconds": 32, "description": "full orchestral swell" },
+      { "start_seconds": 48, "description": "reflective, hopeful lift" },
+      { "start_seconds": 58, "description": "resolve and fade" }
+    ]
+  },
+  "narration": {
+    "language_code": "am-ET",
+    "voice_name": "Kore",
+    "style_instruction": "Solemn, dignified, measured storytelling; clear Amharic pronunciation; natural pauses; avoid theatrical or exaggerated delivery. Tone of reverence and historical gravity.",
+    "voice_consent_record": "Synthetic narrator voice; no real person's voice cloned."
+  },
+  "delivery": {
+    "aspect_ratios": ["16:9"],
+    "resolution": "1080p",
+    "fps": 24,
+    "end_card_text": "Adwa, 1896. Made with AI • Historical consultation pending."
+  },
+  "ethics": {
+    "real_people_appear": false,
+    "consent_status": "Historical figures depicted from archival records. No living person's likeness or voice used. Historical accuracy pending expert review.",
+    "model_licences_reviewed": false,
+    "private_data_reviewed": false
+  },
+  "timeline": {
+    "mode": "sequential",
+    "frame_rate": 24,
+    "total_duration_seconds": 63,
+    "allow_gaps": false,
+    "allow_overlaps": false
+  }
+}

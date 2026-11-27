@@ -1,0 +1,108 @@
+{
+  "profile_id": "battle_of_adwa_cinema_1080p_v2",
+  "profile_name": "Battle of Adwa — Professional Cinema 1080p",
+  "status": "configuration_template_not_a_completed_production",
+  "preserve_existing_modules": true,
+  "primary_delivery": {
+    "aspect_ratio": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1080p",
+    "fps": 24,
+    "container": "mp4",
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 2,
+    "target_audio_loudness_lufs": -14,
+    "faststart": true,
+    "video_profile": "high",
+    "video_crf": 18,
+    "video_preset": "slow",
+    "audio_bitrate": "320k",
+    "true_peak_dbtp": -1.0,
+    "scale_filter": "lanczos"
+  },
+  "secondary_delivery": {
+    "aspect_ratio": "9:16",
+    "enabled": false,
+    "purpose": "Not part of the approved cinema deliverable"
+  },
+  "story": {
+    "historical_subject": "The Battle of Adwa",
+    "target_duration_seconds": 70,
+    "allowed_duration_seconds": {
+      "minimum": 60,
+      "maximum": 90
+    },
+    "recommended_shots": 8,
+    "shot_duration_guidance_seconds": "7-10",
+    "research_sources": "Required; cite primary and reputable secondary sources in production dossier",
+    "facts_must_be_cited": true,
+    "dramatized_elements_must_be_labelled": true,
+    "screenplay_approval_required": true
+  },
+  "languages": {
+    "narration": "am-ET",
+    "subtitle": "en",
+    "subtitle_format": "SRT",
+    "require_native_amharic_review": true,
+    "require_bilingual_subtitle_review": true
+  },
+  "visual_direction": {
+    "look": "cinematic historical realism",
+    "palette": "period-appropriate, documented from references",
+    "character_continuity": "FLUX.2 Klein 4B multi-reference conditioning; approved references under 512x512",
+    "historical_accuracy": "Verify uniforms, weapons, equipment, terrain, geography and named figures against documented sources",
+    "no_generated_text_in_frames": true,
+    "aspect_ratio": "16:9 landscape"
+  },
+  "pipeline_stages": [
+    "script",
+    "keyframes",
+    "shots",
+    "music",
+    "narration",
+    "assemble",
+    "level2_qa"
+  ],
+  "provider_modes": {
+    "image": "cloudflare_workers_ai_flux_2_klein_4b_multipart_reference_conditioning",
+    "video": "wan2.2_official_local_generate_py_ti2v_5b_image_to_video",
+    "music": "ace_step_1_5_official_async_rest_api",
+    "narration": "gemini_tts_amharic_native_speaker_approval",
+    "assembly": "ffmpeg_1080p_lanczos_h264_slow_crf18_aac_48khz"
+  },
+  "quality_gates": [
+    "historical_research_approved",
+    "screenplay_approved",
+    "character_and_period_reference_approved",
+    "all_keyframes_reviewed",
+    "all_generated_video_clips_reviewed",
+    "amharic_pronunciation_approved_by_native_speaker",
+    "english_subtitles_checked",
+    "music_license_and_mix_approved",
+    "final_1080p_16x9_export_probed",
+    "no_placeholder_or_silent_fallbacks"
+  ],
+  "important_limitations": [
+    "Wan2.2 TI2V-5B official reference workflow is 720p at 24fps; upscale to 1080p for the requested export unless a provider offers native 1080p.",
+    "The current sample storyboard is a fictional family-memory story, not a verified Ethiopian historical story. Do not publish it as historical content.",
+    "The current storyboard's shot durations total 63 seconds while project.duration_seconds says 70; timeline.total_duration_seconds is 63. Align these values in the approved film storyboard.",
+    "Wan2.2 is integrated through its official local generate.py CLI, using TI2V-5B image-to-video. It requires a separate Wan2.2 clone, model checkpoint download, compatible Python/PyTorch environment and suitable NVIDIA GPU.",
+    "Wan2.2 TI2V-5B generates 720p at 24fps (1280x704 for landscape); the existing FFmpeg assembly scales the film master to 1920x1080. Upscaling does not create native 1080p detail.",
+    "ACE-Step 1.5 uses the documented asynchronous REST flow: POST /release_task, poll POST /query_result until status 1 or 2, then download the returned file through /v1/audio?path=... . Optional API-key authentication is supported.",
+    "ACE-Step server and Wan2.2 model weights are not bundled in this ZIP. Install and run those upstream projects separately, then configure their local paths/endpoints in .env.",
+    "Wan2.2 TI2V-5B generates 720p at 24fps; final 1920x1080 is an upscale using Lanczos, not native 1080p model detail.",
+    "The included storyboard.json is still a fictional market-story starter and must be replaced with an approved Battle of Adwa screenplay before production.",
+    "Wan2.2 and ACE-Step share one 24GB GPU; run their inference services sequentially or use CPU offload for ACE-Step to avoid VRAM contention.",
+    "Cloudflare FLUX.2 Klein 4B reference inputs must be supplied as multipart binary fields input_image_0..3 and each reference image must be smaller than 512x512."
+  ],
+  "gpu": {
+    "vendor": "NVIDIA",
+    "model": "RTX 4090",
+    "vram_gb": 24,
+    "wan_mode": "TI2V-5B with model offload, dtype conversion and T5 CPU"
+  }
+}

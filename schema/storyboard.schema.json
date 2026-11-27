@@ -1,0 +1,340 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/heritage-film/storyboard.schema.json",
+  "title": "Heritage Short Storyboard Contract",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project",
+    "audience",
+    "creative_direction",
+    "languages",
+    "characters",
+    "reference_sheet",
+    "shots",
+    "music",
+    "narration",
+    "delivery",
+    "ethics",
+    "timeline"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "title",
+        "logline",
+        "duration_seconds"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "logline": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 60,
+          "maximum": 90
+        },
+        "story_subject": {
+          "type": "string"
+        },
+        "story_source": {
+          "type": "string"
+        }
+      }
+    },
+    "audience": {
+      "type": "object",
+      "required": [
+        "who",
+        "where",
+        "intended_feeling"
+      ],
+      "properties": {
+        "who": {
+          "type": "string"
+        },
+        "where": {
+          "type": "string"
+        },
+        "intended_feeling": {
+          "type": "string"
+        }
+      }
+    },
+    "creative_direction": {
+      "type": "object",
+      "required": [
+        "theme",
+        "style_block",
+        "tone"
+      ],
+      "properties": {
+        "theme": {
+          "type": "string"
+        },
+        "style_block": {
+          "type": "string"
+        },
+        "tone": {
+          "type": "string"
+        }
+      }
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "name"
+        ],
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "subtitle_language": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "character_id",
+          "description"
+        ],
+        "properties": {
+          "character_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "reference_image": {
+            "type": "string"
+          },
+          "consent_required": {
+            "type": "boolean"
+          },
+          "consent_record": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "reference_sheet": {
+      "type": "object",
+      "properties": {
+        "prompt": {
+          "type": "string"
+        },
+        "approved_image": {
+          "type": "string"
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "shot_id",
+          "duration_seconds",
+          "purpose",
+          "visual_prompt",
+          "motion_prompt",
+          "narration",
+          "subtitle_en",
+          "music_cue",
+          "seed"
+        ],
+        "properties": {
+          "shot_id": {
+            "type": "string"
+          },
+          "scene_id": {
+            "type": "string"
+          },
+          "duration_seconds": {
+            "type": "number",
+            "minimum": 1
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "shot_type": {
+            "type": "string"
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "visual_prompt": {
+            "type": "string"
+          },
+          "motion_prompt": {
+            "type": "string"
+          },
+          "negative_prompt": {
+            "type": "string"
+          },
+          "narration": {
+            "type": "string"
+          },
+          "subtitle_en": {
+            "type": "string"
+          },
+          "music_cue": {
+            "type": "string"
+          },
+          "seed": {
+            "type": "integer"
+          },
+          "keyframe": {
+            "type": "string"
+          },
+          "video": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "prompt",
+        "instrumental",
+        "duck_under_voice"
+      ],
+      "properties": {
+        "prompt": {
+          "type": "string"
+        },
+        "instrumental": {
+          "type": "boolean"
+        },
+        "duck_under_voice": {
+          "type": "boolean"
+        },
+        "cues": {
+          "type": "array"
+        }
+      }
+    },
+    "narration": {
+      "type": "object",
+      "required": [
+        "language_code",
+        "voice_name",
+        "style_instruction"
+      ],
+      "properties": {
+        "language_code": {
+          "type": "string"
+        },
+        "voice_name": {
+          "type": "string"
+        },
+        "style_instruction": {
+          "type": "string"
+        },
+        "voice_consent_record": {
+          "type": "string"
+        }
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "properties": {
+        "aspect_ratios": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "9:16",
+              "16:9"
+            ]
+          }
+        },
+        "resolution": {
+          "type": "string"
+        },
+        "fps": {
+          "type": "integer"
+        },
+        "end_card_text": {
+          "type": "string"
+        }
+      }
+    },
+    "ethics": {
+      "type": "object",
+      "properties": {
+        "real_people_appear": {
+          "type": "boolean"
+        },
+        "consent_status": {
+          "type": "string"
+        },
+        "model_licences_reviewed": {
+          "type": "boolean"
+        },
+        "private_data_reviewed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "timeline": {
+      "type": "object",
+      "required": [
+        "mode",
+        "frame_rate",
+        "total_duration_seconds"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "sequential",
+            "explicit"
+          ]
+        },
+        "frame_rate": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 120
+        },
+        "total_duration_seconds": {
+          "type": "number",
+          "minimum": 1
+        },
+        "allow_gaps": {
+          "type": "boolean"
+        },
+        "allow_overlaps": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}
